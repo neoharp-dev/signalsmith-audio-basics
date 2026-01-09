@@ -1,6 +1,6 @@
 [submodule "modules/dsp"]
 	path = modules/dsp
-	url = https://github.com/Signalsmith-Audio/dsp.git
+	url = https://github.com/neoharp-dev/signalsmith-audio-dsp.git
 [submodule "modules/hilbert-iir"]
 	path = modules/hilbert-iir
 	url = https://github.com/Signalsmith-Audio/hilbert-iir.git
